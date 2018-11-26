@@ -1,9 +1,17 @@
-CaptainFact is an open-source project, and an open collective. Everyone is welcome to join and take part in the project.
+**CaptainFact** is an open-source project, and an open collective. Everyone is welcome to join and take part in the project. We are inclusive and promote diversity across our members.
 
-To join the core team however, you'll have to prove your skills and - more important - your good will. Judging that may not be easy, but here are some requirements that would be checked, especially for developers:
+**Conditions to join**
+
+To join the technical team however, you'll have to prove your skills and - more important - your good will. Judging that may not be easy, but here are some requirements that will be checked, especially for developers:
 
 * You must have made at least 3 significant contributions.
-* You have presented yourself on [Discord](https://discord.gg/2Qd7hMz).
+* You have presented yourself on [Discord](https://discord.gg/2Qd7hMz), and engaged in discussions.
 * You have shown a good attitude and accept constructive feedback on your work.
 
-If you feel like you meet these criterias and want to join the team to be part of the strategic decisions, feel free to send a message on Discord or by email.
+**About participation**
+
+Most positions will be volunteer-based, so it's ok if you take vacations or don't work on the project for some time. To keep a dynamic and responsive team, it is however important that its members stay engaged on the project. Thus after a period of two months without participation (not especially technical, but at least to the discussions) we will talk with you to confirm you still want to be part of the adventure.
+
+**Feel ready?**
+
+If you feel like you meet these criteria and want to join the team to be part of the strategic decisions, you can send us an email at [join@captainfact.io](mailto:join@captainfact.io).
