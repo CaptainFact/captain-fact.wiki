@@ -10,7 +10,7 @@ To join the technical team however, you'll have to prove your skills and - more 
 
 ### About participation
 
-Most positions will be volunteer-based, so it's ok if you don't work on the project for some time, or not very often. To keep a dynamic and responsive team, it is however important that its members stay engaged on the project. Thus after a period of two months without participation (not especially technical, but at least to the discussions) we will talk with you to confirm that you still want to be part of the adventure.
+Most positions will be volunteer-based, so it's ok if you don't work on the project for some time, or not very often. But to keep a dynamic and responsive team, it is important that its members stay engaged on the project. Thus after a period of two months without participation (not especially technical, but at least to the discussions) we will talk with you to confirm that you still want to be part of the adventure.
 
 ### Feel ready?
 
