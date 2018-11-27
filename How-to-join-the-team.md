@@ -14,4 +14,4 @@ Most positions will be volunteer-based, so it's ok if you don't work on the proj
 
 ### Feel ready?
 
-If you feel like you meet these criteria and want to join the team to be part of the strategic decisions, you can send us an email at [join@captainfact.io](mailto:join@captainfact.io).
+If you feel like you meet these criteria and want to join the team to be part of the strategic decisions, you can send us an email at [join@captainfact.io](mailto:join@captainfact.io) or ping someone from the technical team on [Discord](https://discord.gg/2Qd7hMz).
