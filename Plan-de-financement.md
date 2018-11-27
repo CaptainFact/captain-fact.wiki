@@ -1,4 +1,8 @@
-> CaptainFact dispose d’une page sur Open Collective où tout le monde peut faire un don au projet. Ce document explique à quoi servent les fonds mobilisés, et ce que nous projetons pour le futur. Notre objectif étant de faire avancer le projet de la manière la plus transparente et responsable possible.
+![CaptainFact](https://user-images.githubusercontent.com/1556356/49117964-d8292900-f2a2-11e8-928c-dadbf2687c4b.png)
+
+---
+
+> CaptainFact dispose d’une page sur [Open Collective](https://opencollective.com/captainfact_io) où tout le monde peut faire un don au projet. Ce document explique à quoi servent les fonds mobilisés, et ce que nous projetons pour le futur. Notre objectif étant de faire avancer le projet de la manière la plus transparente et responsable possible.
 
 ### Mission
 Nous avons pour objectif de fournir des outils aux citoyens pour les aider à vérifier les informations qu'ils consultent sur Internet.
@@ -7,7 +11,7 @@ Nous avons pour objectif de fournir des outils aux citoyens pour les aider à v�
 CaptainFact est une initiative à but non lucratif, et l’ensemble du code produit est publié sous licence libre. Le projet a pour vocation de vivre des dons, des bourses et des subventions qu’il pourrait recevoir.
 
 ### Structure
-CaptainFact est aujourd’hui une association de fait, un collectif dont la gouvernance est assurée par l’équipe technique et les ambassadeurs. Tout membre de CaptainFact peut postuler pour devenir ambassadeur s’il répond aux engagements fixés par la charte des ambassadeurs. Il en va de même pour l’équipe technique qui possède ses propres règles d’admission.
+CaptainFact est aujourd’hui une association de fait, un collectif dont la gouvernance est assurée par l’équipe technique et les ambassadeurs. Tout membre de CaptainFact peut postuler pour devenir ambassadeur s’il répond aux engagements fixés par la [charte des ambassadeurs](https://captainfact.io/help/ambassadors). Il en va de même pour l’équipe technique qui possède ses propres [règles d’admission](https://github.com/CaptainFact/captain-fact/wiki/How-to-join-the-team).
 
 Il est possible que CaptainFact se structure en association loi 1901 dans le futur pour des raisons légales ou administratives. Le projet n’a pas vocation à devenir une entreprise.
 
@@ -38,7 +42,7 @@ Pour une totale transparence il est important de noter que Benjamin Piouffle, fo
 
 Étape 2 : à partir de 50.000€ / an
 
-Un.e salarié.e à plein temps pour travailler sur le code frontend et maintenir le projet.
+- Un.e salarié.e à plein temps pour travailler sur le code frontend et maintenir le projet.
 
 Étape 3 : à partir de 80.000€ / an
 
