@@ -18,10 +18,9 @@ To join the ambassador team however, you'll have to prove your skills and - more
 
 ### What about Ambassador candidate decision?
 
-Ambassador will evaluate candidate with call meeting information provided, and also will examine candidate contribution on CF with Log user.
-If everything seems correct, we will inform Technical Team about our interest to recruit you, they will contact you for a feeling call. Technical Team has got a way to add a veto on ambassadeur candidate (Reason must be specify to ambassador and must be serious)
-
-.... To be completed !
+1. Current ambassadors will evaluate the candidate with a call meeting, and also will examine candidate contribution on CF with Log user.
+2. If everything seems correct, we will inform the Technical Team about our interest to recruit you, they will contact you for a feeling call. Technical Team has got a right to add a veto on candidates (reason must be specified, and must be serious).
+3. We will take a decision and inform you about it.
 
 ### It's now up to you
 
