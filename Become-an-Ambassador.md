@@ -14,8 +14,10 @@ To join the ambassador team however, you'll have to prove your skills and - more
 
 ### How to Join
 
-... To be completed !
-
+After having reading this [page](https://captainfact.io/help/ambassadors), first thing is to join the Discord Ambassador [at this adress ](https://discord.gg/gXhwS4m) !
+Then, please take time to explain your motivation in few lines, and provide a way to contact you (phone number or chat contact, none of your private data will be shared to anyone else than Ambassadors). The Ambassadors will then 
+contact you for a first real contact to explain in details the Ambassadors role, engagement, and requirement to become one. If you're agree with that, and you're still accepting to spend your time to help the community and the project, you have probably make the good choice. Except bad feedback, and missing requirement, Ambassadors will inform the Technical Team about our positive feedback (If this is the case), and you should have a new contact with the Technical Team, which have a right of veto. Final decision will be done by Ambassadors (By majority vote), and a feedback will then given to you.
+ 
 ### What about Ambassador candidate decision?
 
 1. Current ambassadors will evaluate the candidate with a call meeting, and also will examine candidate contribution on CF with Log user.
