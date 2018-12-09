@@ -42,8 +42,8 @@ Pour une totale transparence il est important de noter que Benjamin Piouffle, fo
 
 Étape 2 : à partir de 50.000€ / an
 
-- Un.e salarié.e à plein temps pour travailler sur le code frontend et maintenir le projet.
+- Un.e salarié.e à plein temps pour travailler sur le code.
 
 Étape 3 : à partir de 80.000€ / an
 
-- Une deuxième personne pour épauler le dev frontend - soit un profil backend, soit un profil designer (ou autre en fonction des besoins).
+- Un deuxième profil polyvalent pour soutenir le développement du projet sur les autres aspects que le code.
