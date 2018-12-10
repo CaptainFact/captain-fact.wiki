@@ -6,3 +6,6 @@
 - 🇬🇧 [Get started with contributing](https://github.com/CaptainFact/captain-fact/wiki/Get-started-with-contributing)
 - 🇬🇧 [Contributors gratification](https://github.com/CaptainFact/captain-fact/wiki/Contributors-gratification)
 
+# Work in progress
+
+- 🇫🇷 [Statuts d'association](https://github.com/CaptainFact/captain-fact/wiki/%5BTravail-en-cours%5D-Statuts-d'association)
