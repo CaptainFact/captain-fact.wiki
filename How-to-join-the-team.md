@@ -1,4 +1,4 @@
-**CaptainFact** is an open-source project, and an open collective. Everyone is welcome to join and take part in the project. We are inclusive and promote diversity across our members.
+> **CaptainFact** is an open-source project, and an open collective. Everyone is welcome to join and take part in the project. We are inclusive and promote diversity across our members.
 
 ### Conditions to join
 
