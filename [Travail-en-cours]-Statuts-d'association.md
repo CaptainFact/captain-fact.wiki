@@ -6,47 +6,33 @@ Statuts de CaptainFact (Association loi 1901)
 Index
 =====
 
-[Chapitre I - But et Ressources]()
-
-  - [Article 1 : Constitution et Dénomination]()
-
-  - [Article 2 : Objet et Moyens]()
-
-  - [Article 3 : Ressources]()
-
-[Chapitre II - Administration]()
-
-  - [Article 4 : Siège social]()
-
-  - [Article 5 : Durée]()
-
-  - [Article 6 : Membres]()
-
-  - [Article 7 : Conseil d’administration]()
-
-  - [Chapitre III - Adhésion et radiation]()
-
-  - [Article 8 : Membres - Cotisations]()
-
-  - [Article 9 : Radiations]()
-
-[Chapitre III - Assemblées générales]()
-
-  - [Article 10 : Assemblée générale ordinaire]()
-
-  - [Article 11 : Assemblée générale extraordinaire]()
-
-[Chapitre IV - Fonctionnement interne]()
-
-  - [Article 12 : Indemnités]()
-
-  - [Article 13 : Règlement intérieur]()
-
-[Chapitre V - Dissolution et libéralités]()
-
-  - [Article 14 : Dissolution]()
-
-  - [Article 15 : Libéralités]()
+- [Chapitre I - But et Ressources](#chapitre-i---but-et-ressources)
+  * [Article 1 : Constitution et Dénomination](#article-1---constitution-et-d-nomination)
+  * [Article 2 : Objet et Moyens](#article-2---objet-et-moyens)
+    + [Article 2-1 : Objet](#article-2-1---objet)
+    + [Article 2-2 : Moyens](#article-2-2---moyens)
+  * [Article 3 : Ressources](#article-3---ressources)
+- [Chapitre II - Administration](#chapitre-ii---administration)
+  * [Article 4 : Siège social](#article-4---si-ge-social)
+  * [Article 5 : Durée](#article-5---dur-e)
+  * [Article 6 : Membres](#article-6---membres)
+    + [Article 6-1 : Membres Ambassadeurs](#article-6-1---membres-ambassadeurs)
+    + [Article 6-2 : Membres Bénévoles](#article-6-2---membres-b-n-voles)
+    + [Article 6-3 : Membres Bienfaiteurs](#article-6-3---membres-bienfaiteurs)
+    + [Article 6-4 : Membres Partenaires](#article-6-4---membres-partenaires)
+    + [Article 7 : Conseil d’administration](#article-7---conseil-d-administration)
+- [Chapitre III - Adhésion et radiation](#chapitre-iii---adh-sion-et-radiation)
+  * [Article 8 : Membres - Cotisations](#article-8---membres---cotisations)
+  * [Article 9 : Radiations](#article-9---radiations)
+- [Chapitre III - Assemblées générales](#chapitre-iii---assembl-es-g-n-rales)
+  * [Article 10 : Assemblée générale ordinaire](#article-10---assembl-e-g-n-rale-ordinaire)
+  * [Article 11 : Assemblée générale extraordinaire](#article-11---assembl-e-g-n-rale-extraordinaire)
+- [Chapitre IV - Fonctionnement interne](#chapitre-iv---fonctionnement-interne)
+  * [Article 12 : Indemnités](#article-12---indemnit-s)
+  * [Article 13 : Règlement intérieur](#article-13---r-glement-int-rieur)
+- [Chapitre V - Dissolution et libéralités](#chapitre-v---dissolution-et-lib-ralit-s)
+  * [Article 14 : Dissolution](#article-14---dissolution)
+  * [Article 15 : Libéralités](#article-15---lib-ralit-s)
 
 # Chapitre I - But et Ressources
 
@@ -82,7 +68,7 @@ suivants :
     partie des champs de la diffusion et la vérification de
     l’information et ses sujets liés ;
 6.  Organiser toutes activités de présentation, communication et
-    valorisation des actions et des productions de l’association ;]
+    valorisation des actions et des productions de l’association ;
 7.  Organiser des campagnes de don et des recherches de financement
     publics ou privés ;
 8.  Facturer des prestations liées à des développements spécifiques ou
