@@ -11,7 +11,7 @@ To join the technical team however, you'll have to prove your skills and - more 
 ### Recruitment process
 
 1. We'll make a call with you so you can ask any question you may have and we can present you the various implications of being in the technical team.
-2. If everything looks good for us we will inform the Ambassadors about our interest to recruit you, they will contact you for a feeling call. Ambassadors has got a right to add a veto on candidates (reason must be specified, and must be serious).
+2. If everything looks good for us we will inform the Ambassadors about our interest to recruit you, they will contact you for a feeling call.
 3. We will take a decision and inform you about it.
 
 ### About participation
