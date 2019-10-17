@@ -72,4 +72,6 @@ Ou toutes autres formulations cohérentes, à la convenance de la chaîne.
 * **L'acceptation des nouvelles demandes de partenariats nécessitent la validation d'au moins 5 membres du conseil d'administration de l'association.**
 * **[Les demandes de partenariats doivent être envoyées à l'adresse contact@captainfact.io](https://captainfact.io/help/contact)** 
 
+***
+
 PS : Il est possible pour n’importe quel youtuber de créer un compte sur CaptainFact, de publier des vidéos et d’inviter à les vérifier, aux mêmes titre que tous les autres utilisateurs de la plateforme. Les partenaires disposent seulement de facilités et de soutiens supplémentaires.
