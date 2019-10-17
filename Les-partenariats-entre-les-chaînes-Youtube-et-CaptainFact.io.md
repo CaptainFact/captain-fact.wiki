@@ -10,7 +10,7 @@ CaptainFact est une plateforme web open source, indépendante, ainsi qu’une as
 
 ***
 
-## Quels sont les intérêts du partenariats entre CaptainFact et la chaîne Youtube ?
+## Quels sont les intérêts du partenariat entre CaptainFact et la chaîne Youtube ?
 **Les intérêts peuvent diverger d’une chaîne Youtube à l’autre. Voici néanmoins une liste non-exhaustive de ce qu’apporte la plateforme de fact-checking collaboratif.**
 * Un outil d’expression pour les spectateurs des vidéos, qui peuvent ainsi confirmer ou réfuter les informations de la vidéos depuis CaptainFact.
 * Inviter les spectateurs à réagir sur un site de vérification des faits améliore la qualité des échanges, grâce à des informations sourcées, plutôt qu’en échangeant des opinions sans efforts de vérification.
