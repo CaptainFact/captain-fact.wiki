@@ -1,6 +1,6 @@
 > **_Un partenariat gratuit et accessible aux chaînes sérieuses d’au moins 30.000 abonnés, pour bénéficier de la vérification des vidéos, de sources et de débats construits._**
 
-CaptainFact est une plateforme web open source, indépendante, ainsi qu’une association loi 1901. Nous engageons des partenariats des partenariats avec les chaînes Youtube souhaitant permettre au public et à leur communauté de vérifier les faits de leurs contenus vidéos. **Les deux entités, l’association et la chaîne Youtube, restent pleinement indépendantes les unes des autres.** Le contenu des vidéos partenaires n’engagent en rien la position de l’association.
+CaptainFact est une plateforme web open source, indépendante, ainsi qu’une association loi 1901. Nous engageons des partenariats avec les chaînes Youtube souhaitant permettre au public et à leur communauté de vérifier les faits de leurs contenus vidéos. **Les deux entités, l’association et la chaîne Youtube, restent pleinement indépendantes les unes des autres.** Le contenu des vidéos partenaires n’engagent en rien la position de l’association.
 
 **Cette page explique dans le détail le fonctionnement de ce type de partenariats avec les Youtubers :**
 1. Quels sont les intérêts du partenariats entre CaptainFact et la chaîne Youtube ?
