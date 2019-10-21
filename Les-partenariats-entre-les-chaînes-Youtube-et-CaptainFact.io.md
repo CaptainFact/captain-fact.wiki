@@ -12,16 +12,15 @@ CaptainFact est une plateforme web open source, indépendante, ainsi qu’une as
 ## Quels sont les intérêts du partenariat entre CaptainFact et la chaîne Youtube ?
 **Les intérêts peuvent diverger d’une chaîne Youtube à l’autre. Voici néanmoins une liste non-exhaustive de ce qu’apporte la plateforme de fact-checking collaboratif.**
 * N'importe quel spectateur sur Youtube ayant installé notre extension navigateur peut visualiser les vérifications en direct. [En savoir plus](https://captainfact.io/extension)
-* Un outil d’expression pour les spectateurs des vidéos, qui peuvent ainsi confirmer ou réfuter les informations de la vidéos depuis CaptainFact.
-* Inviter les spectateurs à réagir sur un site de vérification des faits améliore la qualité des échanges, grâce à des informations sourcées, plutôt qu’en échangeant des opinions sans efforts de vérification.
-* Inviter les personnes à réagir au contenu de la vidéo à l’aide de sources factuelles « dépassionne les débats » et les rendent plus constructifs.
-* CaptainFact aide les Youtubers à répondre aux critiques sur leurs contenus, en leur permettant d’inviter les personnes à aller sourcer leurs commentaires sur la plateforme.
-* Grâce aux information relatives aux vidéos ainsi vérifiées sur la plateforme, les youtubers peuvent améliorer le contenu de leur chaîne et enrichir leurs vidéos avec des sources.
 * Informer les spectateurs que les informations présentées dans la vidéo sont vérifiées, sinon vérifiables sur CaptainFact, améliore la confiance, rassure quant à l’ouverture du youtuber et quant à la pertinence du contenu (car tout le monde peut alerter d’une erreur).
+* Un outil d’expression pour les spectateurs des vidéos, qui peuvent ainsi confirmer ou réfuter les informations de la vidéos depuis CaptainFact.
+* Inviter les spectateurs à réagir sur un site de vérification des faits améliore la qualité des échanges, grâce à des informations sourcées, plutôt qu’en échangeant des opinions sans efforts de vérification. Réagir au contenu de la vidéo à l’aide de sources factuelles « dépassionne les débats » et les rend plus constructifs.
+* CaptainFact aide les Youtubers à répondre aux critiques sur leurs contenus, en leur permettant d’inviter les personnes à aller sourcer leurs commentaires sur la plateforme.
+* Grâce aux informations relatives aux vidéos ainsi vérifiées sur la plateforme, les youtubers peuvent améliorer le contenu de leur chaîne et enrichir leurs vidéos avec des sources.
 * En publiant leurs vidéos sur la plateforme, la chaîne YoutTube fait connaître ses vidéos auprès d’un nouveau public.
 
 **À travers les partenariats avec les chaînes youtubes, CaptainFact remplit ses missions.**
-* En augmentant l’utilisation du site, CaptainFact sensibilise à l’esprit critique et à l’importance des sources pour se faire une opinion en concordance avec des faits vérifiables.
+* En augmentant la fréquentation du site, CaptainFact sensibilise à l’esprit critique et à l’importance des sources pour se faire une opinion en concordance avec des faits vérifiables.
 * Les nouvelles informations tirées des vidéos et vérifiées sur le site enrichissent une base de données de sources factuelles, permettant de se faire des opinions éclairées sur tous les sujets.
 * La plateforme fait la promotion des créateurs qui ont une démarche honnête et factuelle, ouvert à la remise en question, dans un but de sensibilisation à l’esprit critique.
 * Le fact-checking améliore la qualité des informations circulant sur la toile.
