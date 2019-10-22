@@ -1,3 +1,7 @@
+🇫🇷 [Partenariats Youtube](https://github.com/CaptainFact/captain-fact/wiki/Les-partenariats-entre-les-chaînes-Youtube-et-CaptainFact.io)
+
+🇫🇷 [Statuts de l'association](https://github.com/CaptainFact/captain-fact/wiki/Statuts-de-l%27association-CaptainFact)
+
 🇫🇷 [Plan de financement](https://github.com/CaptainFact/captain-fact/wiki/Plan-de-financement)
 
 🇫🇷 [Devenir Ambassadeur](https://github.com/CaptainFact/captain-fact/wiki/Devenir-Ambassadeur)
