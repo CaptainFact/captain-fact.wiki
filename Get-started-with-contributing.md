@@ -28,7 +28,7 @@ Helping to translate CaptainFact doesn't require any technical skills, it's just
 
 1. Fork the repo
 2. Edit or create files in app/i18n/${YOUR_LOCALE}/${namespace}.js to translate the user interface
-3. Edit or create files in app/assets/assets/help/${YOUR_LOCALE}/${page}.md to translate help pages like this one
+3. Edit or create files in app/static/assets/help/${YOUR_LOCALE}/${page}.md to translate help pages like this one
 4. Make a pull request against staging branch
 
 ### If you don't know what the heck git is about
