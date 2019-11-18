@@ -1,3 +1,5 @@
+![](https://user-images.githubusercontent.com/1556356/49117964-d8292900-f2a2-11e8-928c-dadbf2687c4b.png)
+
 > Adopté par l’assemblée générale du 17-10-2019
 > Le RI de l’association définit les modalités d'application des statuts et en précise son fonctionnement.
 > Ce Règlement intérieur est établi par le Conseil d'administration, qui le fait alors approuver par l'Assemblée générale. Ce règlement éventuel est destiné à fixer les divers points non prévus par les présents statuts, notamment ceux qui ont trait à l'administration interne de l'association.
