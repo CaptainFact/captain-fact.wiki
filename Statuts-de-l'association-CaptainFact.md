@@ -1,3 +1,5 @@
+![](https://user-images.githubusercontent.com/1556356/49117964-d8292900-f2a2-11e8-928c-dadbf2687c4b.png)
+
 ## Chapitre I - But et Ressources
 ### Article 1 : Constitution et Dénomination
 Il est fondé entre les adhérents aux présents statuts une association régie par la loi du 1er Juillet 1901 et le décret du 16 août 1901, ayant pour titre : CaptainFact.
