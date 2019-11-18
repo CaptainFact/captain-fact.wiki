@@ -24,7 +24,7 @@ La décision d’exclusion est adoptée par le conseil statuant à la majorité 
 
 ***
 
-### Article 3 – Assemblées générales
+## Article 3 – Assemblées générales
 
 ### Votes des membres présents
 Les membres présents votent à main levée, par voie électronique ou par des outils informatique spécifique qui seront adopté par le conseil d’administration.
