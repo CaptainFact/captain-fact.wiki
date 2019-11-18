@@ -2,6 +2,8 @@
 
 🇫🇷 [Statuts de l'association](https://github.com/CaptainFact/captain-fact/wiki/Statuts-de-l%27association-CaptainFact)
 
+🇫🇷 [Règlement intérieur](https://github.com/CaptainFact/captain-fact/wiki/Règlement-intérieur-de-l’association-CaptainFact-V1)
+
 🇫🇷 [Plan de financement](https://github.com/CaptainFact/captain-fact/wiki/Plan-de-financement)
 
 🇫🇷 [Devenir Ambassadeur](https://github.com/CaptainFact/captain-fact/wiki/Devenir-Ambassadeur)
