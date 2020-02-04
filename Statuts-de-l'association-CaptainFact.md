@@ -8,7 +8,7 @@ Il est fondé entre les adhérents aux présents statuts une association régie 
 
 **Article 2-1 : Objet**
 
-Créer et diffuser des outils et des pratiques permettant ou facilitant la vérification d’informations, en particulier sur Internet ; promouvoir le vérification citoyenne de l’information.
+Créer et diffuser des outils et des pratiques permettant ou facilitant la vérification d’informations, en particulier sur Internet ; promouvoir la vérification citoyenne de l’information.
 
 **Article 2-2 : Moyens**
 
