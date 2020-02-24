@@ -69,5 +69,5 @@ Ou toutes autres formulations cohérentes, à la convenance de la chaîne.
 ## Comment devenir partenaire ? Quels sont les critères ?
 * **Peuvent devenir partenaire les chaînes youtubes dépassant les 30 000 abonnés**, restriction nécessaire, afin de nous permettre de gérer correctement le nombre de demandes et d'accompagnements.
 * **Les vidéos doivent majoritairement relater de contenus sérieux, vérifiables et à but informatif**.
-* **L'acceptation des nouvelles demandes de partenariats nécessitent la validation d'au moins 5 membres du conseil d'administration de l'association.**
+* **L'acceptation des nouvelles demandes de partenariats nécessitent la validation d'au moins 3 membres du conseil d'administration de l'association.**
 * **[Les demandes de partenariats doivent comporter l'url de votre chaine, l'url de votre compte CaptainFact associé et être envoyées par mail à contact@captainfact.io](https://captainfact.io/help/contact)** 
