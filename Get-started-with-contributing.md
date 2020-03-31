@@ -7,11 +7,11 @@
 
 There are many things to do on CaptainFact if you're a coder!
 
-* Want to play with the awesomeness of Elixir, a functional and fault-tolerant language with a beautiful syntax that will turn you into a real hipster? Check the [backend issues](https://gitlab.com/CaptainFact/captain-fact-api/issues)!
+* Want to play with the awesomeness of Elixir, a functional and fault-tolerant language with a beautiful syntax that will turn you into a real hipster? Check the [backend issues](https://github.com/CaptainFact/captain-fact/labels/backend)!
 
-* Are you more of a frontend developer? We use React, Redux and are always looking for improvements and new features on the UX and UI. Feel free to check the [frontend's issues](https://gitlab.com/CaptainFact/captain-fact-frontend/issues).
+* Are you more of a frontend developer? We use React, Redux and are always looking for improvements and new features on the UX and UI. Feel free to check the [frontend's issues](https://github.com/CaptainFact/captain-fact/labels/frontend).
 
-* Want to do more obscure things? Check the [browser's extension](https://gitlab.com/CaptainFact/captain-fact-extension/issues) and its linked [video overlay injector](https://gitlab.com/CaptainFact/captain-fact-overlay-injector/issues).
+* Want to do more obscure things? Check the [browser's extension](https://github.com/CaptainFact/captain-fact/labels/extension) and its linked [video overlay injector](https://github.com/CaptainFact/captain-fact/labels/extension).
 
 :information_source: Once you've made some contributions, go on the [contributors gratification](https://github.com/CaptainFact/captain-fact/wiki/Contributors-gratification) page to get goodies!
 
