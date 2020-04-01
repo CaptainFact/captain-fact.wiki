@@ -52,13 +52,13 @@ Tout membre Ambassadeur peut être radié de ses fonctions en cas de non respect
 
 **Article 6-2 : Membres Bénévoles**
 
-Le rôle de Bénévole est ouvert à toute personne physique s’étant acquittée de la cotisation annuelle obligatoire (voir Article 8). Les membres Bénévoles peuvent participer et voter à l’assemblée générale. Ils peuvent également rejoindre le Conseil d'administration sous réserve d’acceptation par ce dernier.
+Le rôle de Bénévole est ouvert à toute personne physique s’étant acquittée de la cotisation annuelle obligatoire (voir Article 9). Les membres Bénévoles peuvent participer et voter à l’assemblée générale. Ils peuvent également rejoindre le Conseil d'administration sous réserve d’acceptation par ce dernier.
 
 Ils peuvent prendre en charge toute mission s'inscrivant dans l'objet de l'association avec l’accord d’un membre Ambassadeur ou du Conseil d'administration.
 
 **Article 6-3 : Membres Bienfaiteurs**
 
-Peut devenir membre bienfaiteur toute personne physique ou morale ayant contribué par une cotisation telle que définie à l’Article 8. Les membres bienfaiteurs ont un rôle d’observateurs et peuvent être consultés par décision du Conseil d’administration. Ils peuvent participer à l’assemblée générale, mais ne peuvent pas voter.
+Peut devenir membre bienfaiteur toute personne physique ou morale ayant contribué par une cotisation telle que définie à l’Article 9. Les membres bienfaiteurs ont un rôle d’observateurs et peuvent être consultés par décision du Conseil d’administration. Ils peuvent participer à l’assemblée générale, mais ne peuvent pas voter.
 
 **Article 6-4 : Membre d’Honneur**
 
