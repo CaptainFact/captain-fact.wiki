@@ -99,6 +99,7 @@ Sont membres actifs ceux qui ont pris l'engagement de verser annuellement une so
 * Membre Bénévoles
 * Membre Bienfaiteurs
 * Membre d’Honneur
+
 Les montants des cotisations sont fixés par le Conseil d’administration dans le Règlement intérieur.
 
 ### Article 10 : Radiations
