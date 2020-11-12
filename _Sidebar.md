@@ -6,8 +6,6 @@
 
 🇫🇷 [Plan de financement](https://github.com/CaptainFact/captain-fact/wiki/Plan-de-financement)
 
-🇫🇷 [Devenir Ambassadeur](https://github.com/CaptainFact/captain-fact/wiki/Devenir-Ambassadeur)
-
 🇫🇷 [Le rôle des Ambassadeurs](https://github.com/CaptainFact/captain-fact/wiki/Le-role-des-Ambassadeurs)
 
 🇬🇧 [How to join the team](https://github.com/CaptainFact/captain-fact/wiki/How-to-join-the-team)
