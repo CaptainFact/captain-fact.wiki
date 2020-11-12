@@ -51,9 +51,9 @@ Une délibération est alors faite entre Ambassadeurs, puis vous êtes recontact
 Une période d’essai d’une durée d’1 mois est imposée aux Ambassadeurs nouvellement nommés. Durant cette période l’Ambassadeur sera évalué sur ses actions durant cette période, à l’issue de laquelle il sera ou non confirmée dans son rôle d’Ambassadeur lors d’un dernier entretien.
 
 ## Références et liens
-Discord des Ambassadeurs : [https://discord.gg/gXhwS4m](https://discord.gg/gXhwS4m).
-Page Ambassadeur sur le site CaptainFact : [https://captainfact.io/help/ambassadors](https://captainfact.io/help/ambassadors).
-Devenir Ambassadeur (Github) : https://github.com/CaptainFact/captain-fact/wiki/Le-r%C3%B4le-des-Ambassadeurs.
-Discord CaptainFact : [https://discord.gg/2Qd7hMz](https://discord.gg/2Qd7hMz).
-…
+* Discord des Ambassadeurs : [https://discord.gg/gXhwS4m](https://discord.gg/gXhwS4m).
+* Page Ambassadeur sur le site CaptainFact : [https://captainfact.io/help/ambassadors](https://captainfact.io/help/ambassadors).
+* Devenir Ambassadeur (Github) : [Le rôle des Ambassadeurs](https://github.com/CaptainFact/captain-fact/wiki/Le-role-des-Ambassadeurs)
+* Discord CaptainFact : [https://discord.gg/2Qd7hMz](https://discord.gg/2Qd7hMz).
+* …
 
