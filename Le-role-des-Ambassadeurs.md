@@ -53,7 +53,7 @@ Une période d’essai d’une durée d’1 mois est imposée aux Ambassadeurs n
 ## Références et liens
 Discord des Ambassadeurs : [https://discord.gg/gXhwS4m](https://discord.gg/gXhwS4m).
 Page Ambassadeur sur le site CaptainFact : [https://captainfact.io/help/ambassadors](https://captainfact.io/help/ambassadors).
-Devenir Ambassadeur (Github) : [https://github.com/CaptainFact/captain-fact/wiki/Le-r%C3%B4le-des-Ambassadeurs./_edit](https://github.com/CaptainFact/captain-fact/wiki/Le-r%C3%B4le-des-Ambassadeurs./_edit)
+Devenir Ambassadeur (Github) : https://github.com/CaptainFact/captain-fact/wiki/Le-r%C3%B4le-des-Ambassadeurs.
 Discord CaptainFact : [https://discord.gg/2Qd7hMz](https://discord.gg/2Qd7hMz).
 …
 
