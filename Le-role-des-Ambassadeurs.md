@@ -34,7 +34,7 @@ Un système de défraiement (remboursement) est organisé via la plateforme Open
 
 ## Quel est la durée du ‘mandat’ d’Ambassadeur ?
 Le mandat est d’une durée d’un an renouvelable durant les Conseils d’Administration de l’association CaptainFact à la majorité des représentés aux conseils d’administration -1 voix.
-Les Ambassadeurs non membres ne peuvent voter ni pour leur renouvellement, ni pour celui des Ambassadeurs membre. Dans ce cas, le renouvellement d’un Ambassadeur non membre est voté à la majorité des représentants aux conseils d’administration.
+Les Ambassadeurs non membres ne peuvent voter ni pour leur renouvellement, ni pour celui des Ambassadeurs membres. Dans ce cas, le renouvellement d’un Ambassadeur non membre est voté à la majorité des représentants aux conseils d’administration.
 
 Il n’y a pas de limite au nombre de renouvellements.
 
