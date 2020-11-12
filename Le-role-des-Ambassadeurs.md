@@ -1,7 +1,7 @@
 # Le rôle des Ambassadeurs de CaptainFact
 
 ## L’origine des Ambassadeurs ?
-Benjamin Piouffle est l’initiateur du projet CaptainFact et a toujours eu à cœur de s’assurer que la communauté constituée autour de ce projet soit un pilier de celui-ci. De là est née l’idée de nommer des Ambassadeurs afin d’assurer avant toute chose le lien nécessaire entre les équipes dirigeantes et/ou techniques et la communauté des utilisateurs.
+Benjamin Piouffle est l’initiateur du projet CaptainFact et a toujours eu à cœur de s’assurer que la communauté constituée autour de ce projet soit un pilier de celui-ci. De là est née l’idée de nommer des Ambassadeurs, afin d’assurer avant toute chose le lien nécessaire entre les équipes dirigeantes et/ou techniques et la communauté des utilisateurs.
 Ces Ambassadeurs ont également un rôle de contre-pouvoir sur les décisions prises, à l’image d’un barreur qui s’assure du cap de son bateau, sans en être pour autant le capitaine.
 
 ## Quel est le rôle des Ambassadeurs au sein de l'association CaptainFact ?
@@ -15,11 +15,11 @@ Les Ambassadeurs assurent une communication régulière avec les membres du CA e
 Ils ont une mission de relais sur les problématiques exprimées par la communauté.
 Ils donnent également un avis en lien avec celui de la communauté sur les priorités de développement.
 Les Ambassadeurs font aussi connaître le projet à travers les actions suivantes :
-Publier et partager sur les réseaux sociaux
-Participer à des évènements (salon, rencontres associatives, rencontres avec des élus)
-Démarcher des institutions publiques (pour le financement, ou pour la promotion du projet par exemple).
-Organiser des rencontres avec la communauté (via Discord, en terrasse de café, ou pourquoi pas chez vous, toutes les options sont possibles)
-Participation aux réunions hebdomadaires du mardi soir 21h sur le discord de CaptainFact (aide à l'utilisation de l’outil, conseils de fact-checking, recueil des besoins de la communauté, etc..)
+- Publier et partager sur les réseaux sociaux
+- Participer à des évènements (salon, rencontres associatives, ...)
+- Démarcher des institutions publiques (pour le financement, ou pour la promotion du projet par exemple).
+- Organiser des rencontres avec la communauté (via Discord, en terrasse de café, ou pourquoi pas chez vous, toutes les options sont possibles)
+- Participation aux réunions hebdomadaires du mardi soir 21h sur le discord de CaptainFact (aide à l'utilisation de l’outil, conseils de fact-checking, recueil des besoins de la communauté, etc..)
 
 
 ## Dois-je remplir toutes ces actions pour prétendre devenir Ambassadeur ?
@@ -28,8 +28,8 @@ Absolument pas, chacun est libre de ce qu’il souhaite faire des actions listé
 
 ## Les frais engagés en tant qu’Ambassadeur peuvent-il être pris en charge ?
 Les frais engagés pour participer à des évènements au nom de l'association CaptainFact peuvent être pris en charge, sous réserve d’accord préalable du Conseil d’Administration et du Trésorier.
-Il sera privilégié par l’Ambassadeur de trouver les solutions les moins onéreuses sur les frais engagés, le budget de l'association étant malheureusement limité.
-Un système de défraiement (remboursement) est organisé via la plateforme OpenCollective, les frais étant engagés par l’Ambassadeur avant de faire l’objet d’un défraiement (justificatifs obligatoire)
+Il sera privilégié par l’Ambassadeur de trouver les solutions les moins onéreuses sur les frais engagés.
+Un système de défraiement (remboursement) est organisé via la plateforme OpenCollective, les frais étant engagés par l’Ambassadeur avant de faire l’objet d’un défraiement (justificatifs obligatoire).
 
 
 ## Quel est la durée du ‘mandat’ d’Ambassadeur ?
@@ -48,7 +48,7 @@ Il vous suffit de rejoindre le Discord des Ambassadeurs (Lien ci-dessous), et de
 Les Ambassadeurs prendront alors contact avec vous, soit par Discord, soit par téléphone, afin d’échanger plus en avant sur les envies qui vous poussent à devenir l’un des nôtres. Voyez ceci comme une sorte d’entretien informel, histoire d’en apprendre un peu plus sur vous.
 Une délibération est alors faite entre Ambassadeurs, puis vous êtes recontacté et informé de la décision finale.
 
-Une période d’essai d’une durée d’1 mois est imposée aux Ambassadeurs nouvellement nommés. Durant cette période l’Ambassadeur sera évalué sur ses actions durant cette période, à l’issue de laquelle il sera ou non confirmée dans son rôle d’Ambassadeur lors d’un dernier entretien.
+Une période d’essai d’une durée d’1 mois est imposée aux Ambassadeurs nouvellement nommés. L’Ambassadeur sera évalué sur ses actions durant cette période, à l’issue de laquelle il sera ou non confirmé dans son rôle d’Ambassadeur lors d’un dernier entretien.
 
 ## Références et liens
 * Discord des Ambassadeurs : [https://discord.gg/gXhwS4m](https://discord.gg/gXhwS4m).
