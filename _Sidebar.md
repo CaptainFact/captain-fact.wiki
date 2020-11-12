@@ -8,6 +8,8 @@
 
 🇫🇷 [Devenir Ambassadeur](https://github.com/CaptainFact/captain-fact/wiki/Devenir-Ambassadeur)
 
+🇫🇷 [Le rôle des Ambassadeurs](https://github.com/CaptainFact/captain-fact/wiki/Le-role-des-Ambassadeurs)
+
 🇬🇧 [How to join the team](https://github.com/CaptainFact/captain-fact/wiki/How-to-join-the-team)
 
 🇬🇧 [Get started with contributing](https://github.com/CaptainFact/captain-fact/wiki/Get-started-with-contributing)
