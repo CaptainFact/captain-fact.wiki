@@ -60,7 +60,7 @@ Ils peuvent prendre en charge toute mission s'inscrivant dans l'objet de l'assoc
 
 Peut devenir membre bienfaiteur toute personne physique ou morale ayant contribué par une cotisation telle que définie à l’Article 9. Les membres bienfaiteurs ont un rôle d’observateurs et peuvent être consultés par décision du Conseil d’administration. Ils peuvent participer à l’assemblée générale, mais ne peuvent pas voter.
 
-**Article 6-4 : Membre d’Honneur**
+**Article 6-4 : Membres d’Honneur**
 
 Peut devenir membre d’honneur, toute personne physique ayant été membre bénévole et reconnu par le Conseil d’administration comme ayant apporté une grande contribution au projet. Il est désigné par le Conseil d’administration sur proposition de l’un de ces membres par vote à la majorité des voix.
 
