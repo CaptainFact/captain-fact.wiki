@@ -39,7 +39,7 @@ Il pourra être transféré par simple décision du Conseil d'administration.
 La durée de l’association est illimitée.
 
 ### Article 6 : Membres
-L’association se compose de cinq catégories de membres détaillées ci-dessous. Les personnes morales ayant siège aux assemblées générales devront être représentées par un membre de leur organisation et ne peuvent compter que pour une voix lors des votes.
+L’association se compose de catégories de membres détaillées ci-dessous. Les personnes morales ayant siège aux assemblées générales devront être représentées par un membre de leur organisation et ne peuvent compter que pour une voix lors des votes.
 
 **Article 6-1 : Membres Ambassadeurs**
 
