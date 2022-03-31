@@ -32,7 +32,7 @@ Il sera privilégié par l’Ambassadeur de trouver les solutions les moins oné
 Un système de défraiement (remboursement) est organisé via la plateforme OpenCollective, les frais étant engagés par l’Ambassadeur avant de faire l’objet d’un défraiement (justificatifs obligatoire).
 
 
-## Quel est la durée du ‘mandat’ d’Ambassadeur ?
+## Quelle est la durée du ‘mandat’ d’Ambassadeur ?
 Le mandat est d’une durée d’un an renouvelable durant les Conseils d’Administration de l’association CaptainFact à la majorité des représentés aux conseils d’administration -1 voix.
 Les Ambassadeurs non membres ne peuvent voter ni pour leur renouvellement, ni pour celui des Ambassadeurs membres. Dans ce cas, le renouvellement d’un Ambassadeur non membre est voté à la majorité des représentants aux conseils d’administration.
 
