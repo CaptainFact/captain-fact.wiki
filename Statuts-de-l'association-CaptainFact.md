@@ -39,7 +39,7 @@ Il pourra être transféré par simple décision du Conseil d'administration.
 La durée de l’association est illimitée.
 
 ### Article 6 : Membres
-L’association se compose de catégories de membres détaillées ci-dessous. Les personnes morales ayant siège aux assemblées générales devront être représentées par un membre de leur organisation et ne peuvent compter que pour une voix lors des votes.
+L’association se compose de trois catégories de membres détaillées ci-dessous. Les personnes morales ayant siège aux assemblées générales devront être représentées par un membre de leur organisation et ne peuvent compter que pour une voix lors des votes.
 
 **Article 6-1 : Membres Ambassadeurs**
 
@@ -60,33 +60,31 @@ Ils peuvent prendre en charge toute mission s'inscrivant dans l'objet de l'assoc
 
 Peut devenir membre bienfaiteur toute personne physique ou morale ayant contribué par une cotisation telle que définie à l’Article 9. Les membres bienfaiteurs ont un rôle d’observateurs et peuvent être consultés par décision du Conseil d’administration. Ils peuvent participer à l’assemblée générale, mais ne peuvent pas voter.
 
-**Article 6-4 : Membres d’Honneur**
+### Article 7 : Le Bureau
 
-Peut devenir membre d’honneur, toute personne physique ayant été membre bénévole et reconnu par le Conseil d’administration comme ayant apporté une grande contribution au projet. Il est désigné par le Conseil d’administration sur proposition de l’un de ces membres par vote à la majorité des voix.
+Le bureau est composé de 4 membres répartis comme suit : 
+* un(e) Président(e) ;
+* un(e) Vice président(e) ;
+* un(e) Secrétaire ;
+* un(e) Trésorier(e).
 
-### Article 7 : Président et Trésorier
-Le Président et le Trésorier sont élus au scrutin majoritaire par l’Assemblée générale tous les deux ans. 
+Le bureau est élu tous les deux ans par le conseil d’administration. En cas de décès, de démission, d’empêchement définitif ou de révocation d’un membre du bureau, il est pourvu à son remplacement à la plus prochaine séance du conseil d’administration. Les fonctions de ce nouveau membre prennent fin à la date à laquelle aurait normalement expiré le mandat initial.
 
 Le Président représente l’association dans tous les actes de la vie civile. Il ordonne les dépenses. Il peut donner délégation de pouvoir avec l’accord du Conseil d’administration et dans le cadre du Règlement intérieur.
+ 
+Cependant, le Président peut, sans autorisation préalable du Conseil d'administration, faire tout acte conservatoire ou diligenter toute action préservant les intérêts de l’association lorsque l’urgence le justifie.
+Le Vice-Président remplace le Président en cas d’incapacité de celui-ci à remplir ses missions.
+Le Trésorier encaisse les recettes et acquitte les dépenses. Il peut donner délégation dans les conditions définies par le règlement intérieur.
+Le Secrétaire organise les assemblées générales, gère les convocations, rédige les procès-verbaux et les comptes rendus.
 
-Cependant, le Président peut, sans autorisation préalable du Conseil d'administration faire tout acte conservatoire ou diligenter toute action préservant les intérêts de l’association lorsque l’urgence le justifie.
-Le Trésorier encaisse les recettes et acquitte les dépenses.
 
 ### Article 8 : Conseil d’administration
 
-Le Conseil d’administration est composé à sa création de l’ensemble des Ambassadeurs, et des membres bénévoles faisant partie de l’équipe technique.
-
-Au-delà d’un nombre de 100 membres de l’association, le Conseil d’administration sera élu, puis renouvelé chaque année par moitié, la première moitié étant tirée au sort au cours de l’Assemblée générale.
-
-Le Conseil d’administration doit être composée de 10% à  50% de membres Ambassadeurs.
-
+Le Conseil d’administration doit être composé d’au minimum 20% de membres Ambassadeurs.
 L'association est dirigée par un Conseil d’administration de maximum 15 membres, élus pour 2 années par l'Assemblée générale. Les membres sont rééligibles.
-
 En cas de vacances, le  Conseil d'administration pourvoit provisoirement au remplacement de ses membres. Il est procédé à leur remplacement définitif par la plus prochaine Assemblée générale. Les pouvoirs des membres ainsi élus prennent fin à l'expiration du mandat des membres remplacés.
-
 Le Conseil d'administration se réunit au moins une fois tous les six mois, sur convocation du président, ou à la demande du quart de ses membres.
-
-Les décisions sont prises à la majorité des voix ; en cas de partage, la voix du président est prépondérante.
+Les décisions sont prises selon les modalités définies dans le règlement intérieur.
 Tout membre du  Conseil d'administration qui, sans excuse, n'aura pas assisté à trois réunions consécutives sera considéré comme démissionnaire.
 
 ***
@@ -98,7 +96,6 @@ Sont membres actifs ceux qui ont pris l'engagement de verser annuellement une so
 * Membre Ambassadeurs
 * Membre Bénévoles
 * Membre Bienfaiteurs
-* Membre d’Honneur
 
 Les montants des cotisations sont fixés par le Conseil d’administration dans le Règlement intérieur.
 
@@ -114,21 +111,19 @@ La qualité de membre se perd par :
 L'Assemblée générale ordinaire comprend tous les membres de l'association à quelque titre qu'ils soient.
 Elle se réunit chaque année au mois de janvier.
 
-Quinze jours au moins avant la date fixée, les membres de l'association sont convoqués par les soins du Président. L'ordre du jour est fixé par le Conseil d'administration. Il doit figurer sur les convocations, envoyées au minimum 7 jours avant la tenue de l’assemblée générale par voie électronique.
+Sept jours au moins avant la date fixée, les membres de l'association sont convoqués par les soins du Président. L'ordre du jour est fixé par le Conseil d'administration. Il doit figurer sur les convocations, envoyées au minimum 7 jours avant la tenue de l’assemblée générale par voie électronique.
 
 Le Président, assisté des membres du  Conseil d'administration, préside l'Assemblée générale et expose la situation morale et l’activité de l'association.
 
 Le Trésorier rend compte de la gestion et soumet les comptes annuels (bilan, compte de résultat et annexe) à l'approbation de l'Assemblée générale.
-
 Ne peuvent être abordés que les points inscrits à l'ordre du jour.
 
 Les décisions sont prises à la majorité des voix des membres présents ou exprimés. En cas d’égalité, la voix du président est prépondérante.
-
 Il est procédé, après épuisement de l'ordre du jour, au renouvellement des mandats.
 
-Les décisions de l’Assemblée générale s’imposent à tous les membres, y compris absents ou représentés. Le quorum est fixé à 50% des membres réunis.
-
+Les décisions de l’Assemblée générale s’imposent à tous les membres, y compris absents ou représentés. 
 Chaque membre peut obtenir au maximum une délégation de pouvoir d’un autre membre.
+
 
 ### Article 12 : Assemblée générale extraordinaire
 
